@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
 
-export default function Timeline({ items }) {
+export default function Timeline({ id, label, title, items }) {
   return (
-    <section className="section" id="experience">
+    <section className="section" id={id}>
       <div className="container">
         <div className="section-heading">
-          <p className="section__label">Experience</p>
-          <h2>A snapshot of the teams, products, and learning moments behind my work.</h2>
+          <p className="section__label">{label}</p>
+          <h2>{title}</h2>
         </div>
 
         <div className="timeline">

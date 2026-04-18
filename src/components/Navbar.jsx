@@ -44,8 +44,8 @@ export default function Navbar({
     <header className="navbar">
       <div className="container navbar__inner">
         <button className="navbar__brand" onClick={() => handleNavClick("#hero")}>
-          <span className="navbar__brand-mark">DP</span>
-          <span>Developer Portfolio Dashboard</span>
+          <span className="navbar__brand-mark">DS</span>
+          <span>Dev space</span>
         </button>
 
         <nav className={`navbar__nav ${menuOpen ? "is-open" : ""}`}>

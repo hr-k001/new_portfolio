@@ -1,4 +1,4 @@
-const timeline = [
+const education = [
   {
     period: "Aug 2022 - Jun 2026",
     title: "BE in Computer Science",
@@ -22,4 +22,4 @@ const timeline = [
   },
 ];
 
-export default timeline;
+export default education;

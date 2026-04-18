@@ -21,7 +21,8 @@
   color: var(--accent-strong);
   text-transform: uppercase;
   letter-spacing: 0.18em;
-  font-size: 0.8rem;
+  font-size: 0.92rem;
+  font-weight: 600;
   margin-bottom: 1rem;
 }
 
@@ -546,14 +547,14 @@ p {
 
 .timeline__header {
   display: grid;
-  gap: 0.8rem;
-  margin-bottom: 1rem;
+  gap: 0.4rem;
+  margin-bottom: 0.55rem;
 }
 
 .timeline__subtitle {
   color: var(--text);
   font-weight: 600;
-  margin-bottom: 1rem;
+  margin-bottom: 0.6rem;
 }
 
 .contact__intro,

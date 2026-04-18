@@ -31,7 +31,7 @@ export default function Projects({ projects }) {
         <div className="projects__header">
           <div className="section-heading">
             <p className="section__label">Projects</p>
-            <h2>Dynamic portfolio highlights with search and technology filters.</h2>
+            <h2>Projects that reflect my approach to full-stack development and problem solving.</h2>
           </div>
 
           <div className="projects__controls">

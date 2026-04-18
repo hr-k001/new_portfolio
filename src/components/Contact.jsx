@@ -4,8 +4,8 @@ import { motion } from "framer-motion";
 const contactDetails = [
   {
     label: "Email",
-    value: "himanshukumar14092003@gmail.com",
-    href: "mailto:himanshukumar14092003@gmail.com",
+    value: "hkraj9105@gmail.com",
+    href: "mailto:hkraj9105@gmail.com",
   },
   {
     label: "Phone",
@@ -54,7 +54,7 @@ export default function Contact() {
       ].join("\n")
     );
 
-    window.location.href = `mailto:himanshukumar14092003@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:hkraj9105@gmail.com?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -68,11 +68,6 @@ export default function Contact() {
         >
           <p className="section__label">Contact</p>
           <h2>Let&apos;s build something ambitious together.</h2>
-          <p>
-            This section is intentionally simple for now. Visitors can write a
-            message in the box below, and your key contact details stay visible
-            in a clean, easy-to-scan layout.
-          </p>
         </motion.div>
 
         <motion.div

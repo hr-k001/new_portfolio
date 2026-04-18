@@ -10,7 +10,8 @@ import Contact from "./components/Contact";
 import ScrollProgress from "./components/ScrollProgress";
 import projectsData from "./data/projects";
 import skillsData from "./data/skills";
-import timelineData from "./data/timeline";
+import educationData from "./data/education";
+import experienceData from "./data/experience";
 import "./styles/app.css";
 
 const navLinks = [
@@ -18,6 +19,7 @@ const navLinks = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
+  { label: "Education", href: "#education" },
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
@@ -90,7 +92,18 @@ export default function App() {
         <AnimatePresence mode="wait">
           <Projects projects={projects} />
         </AnimatePresence>
-        <Timeline items={timelineData} />
+        <Timeline
+          id="education"
+          label="Education"
+          title="The academic foundation that shaped how I learn, build, and solve problems."
+          items={educationData}
+        />
+        <Timeline
+          id="experience"
+          label="Experience"
+          title="The roles and hands-on work that are shaping my software engineering journey."
+          items={experienceData}
+        />
         <Contact />
       </main>
     </div>
